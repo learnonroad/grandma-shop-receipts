@@ -8,7 +8,10 @@ output directory.
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "Grandma, I teach computers to count the shop's receipts, then I tell the boss which shelf is lying."
+ADDRESS = "Grandma, I teach computers to count the shop's receipts, "
+PUNCHLINE = "then I tell the boss which shelf is lying."
+
+ENTRY_TEXT = ADDRESS + PUNCHLINE
 
 
 def main() -> None:
